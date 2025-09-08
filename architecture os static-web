@@ -1,0 +1,13 @@
+User (Browser)
+     |
+     v
+ [Direct Access via IP / Default Hosting URL]
+     |
+     v
+CDN (Optional)
+     |
+     v
+Web Server / Static Storage
+     |
+     v
+Static Files (HTML, CSS, JS, Images)
